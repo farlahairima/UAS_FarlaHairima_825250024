@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+.video-stats-section {
+  width: 100%;
+}
+
+/* video banner */
+.video-banner {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  background-image: url('/images/video-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* play button */
+.play-btn-wrapper {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashed-circle-rotate {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px dashed #00aeef;
+  animation: spinDashed 12s linear infinite;
+}
+
+@keyframes spinDashed {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* button play */
+.play-button {
+  width: 90px;
+  height: 90px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00aeef;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.play-button:hover {
+  background-color: #00aeef;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* stats counter */
+.stats-bar {
+  background-color: #1b4974;
+  padding: 50px 0;
+  color: #ffffff;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0 15px;
+}
+
+.stat-col:last-child .stat-item {
+  border-right: none;
+}
+
+.stat-number {
+  font-family: 'Poppins', sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #ffffff;
+}
+
+.stat-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #c0d8f0;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .video-banner {
+    height: 350px;
+  }
+
+  .stat-item {
+    border-right: none;
+  }
+
+  .stat-number {
+    font-size: 28px;
+  }
+}

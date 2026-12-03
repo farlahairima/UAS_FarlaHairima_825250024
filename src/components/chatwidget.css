@@ -1,0 +1,43 @@
+.floating-chat-wrapper {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 1050;
+}
+
+/* button utama */
+.floating-chat-btn {
+    position: relative;
+    width: 58px;
+    height: 58px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* lingkaran widget nya */
+.chat-main-circle {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2b39d8 0%, #1924b5 100%);
+    color: #ffffff;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 22px rgba(25, 36, 181, 0.38);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 2;
+}
+
+/* efek hover */
+.floating-chat-btn:hover .chat-main-circle {
+    transform: scale(1.06);
+    box-shadow: 0 12px 26px rgba(25, 36, 181, 0.48);
+}

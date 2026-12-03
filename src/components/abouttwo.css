@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap');
+
+.about-two-section {
+    padding: 100px 0;
+    background-color: #ffffff;
+    font-family: 'Work Sans', sans-serif;
+}
+
+/* foto di kiri */
+.about-two-img-box {
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.about-two-img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+}
+
+/* subtitle n judul */
+.about-two-subtitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #00aeef;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.about-two-subtitle .subtitle-line {
+    display: inline-block;
+    width: 35px;
+    height: 1px;
+    background-color: #00aeef;
+}
+
+.about-two-title {
+    color: #0b1b3f;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 24px;
+}
+
+/* button play  */
+.about-two-play-wrapper {
+    display: flex;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+.about-two-play-btn {
+    position: relative;
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.about-two-play-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px dashed #00aeef;
+    animation: spinDashed 12s linear infinite;
+}
+
+.play-inner-circle {
+    position: relative;
+    z-index: 2;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 2px solid #0b1b3f;
+    background-color: #ffffff;
+    color: #0b1b3f;
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.about-two-play-btn:hover {
+    transform: scale(1.06);
+}
+
+.about-two-play-btn:hover .play-inner-circle {
+    background-color: #00aeef;
+    border-color: #00aeef;
+    color: #ffffff;
+}
+
+@keyframes spinDashed {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* drop cap paragraph */
+.dropcap-paragraph {
+    color: #8a8fa3;
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 22px;
+}
+
+.dropcap-letter {
+    float: left;
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 0.85;
+    color: #0b1b3f;
+    margin-right: 12px;
+    margin-top: 4px;
+}
+
+/* link more about us */
+.more-about-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #0b1b3f;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.more-about-link i {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+.more-about-link:hover {
+    color: #00aeef;
+}
+
+.more-about-link:hover i {
+    transform: translateX(4px);
+}
+
+/* card book activities */
+.book-activities-outer {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+.book-activities-card {
+    padding: 45px 35px;
+    border-radius: 6px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.book-activities-title {
+    color: #0b1b3f;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 28px;
+}
+
+.activities-select {
+    height: 50px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #4a5568;
+    padding: 0 16px;
+    box-shadow: none !important;
+}
+
+.activities-select:focus {
+    border-color: #00aeef;
+}
+
+.btn-start-booking {
+    width: 100%;
+    height: 50px;
+    background-color: #00aeef;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-start-booking:hover {
+    background-color: #0b1b3f;
+}
+
+/* card bagian bawah*/
+.three-cards-container {
+    margin-top: 140px; 
+    background-color: #fafafa;
+    padding: 35px;
+    border-radius: 6px;
+}
+
+.grid-booking-card {
+    padding: 45px 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-booking-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .three-cards-container {
+    margin-top: 50px;
+    padding: 20px;
+  }
+}

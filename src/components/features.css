@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=Work+Sans:wght@400;500&display=swap');
+
+/* padding */
+.features-section {
+  padding: 100px 0 70px 0;
+  background-color: #ffffff;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* header, subtitle n title */
+.features-header {
+  margin-bottom: 50px;
+}
+
+.features-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.features-script {
+  color: #00aeef;
+  font-family: 'Great Vibes', cursive;
+  font-style: italic;
+  font-size: 26px;
+}
+
+.features-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.features-line .dash {
+  display: block;
+  width: 10px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.features-line .solid {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.features-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* card styling */
+.feature-card {
+  background-color: #ffffff;
+  padding: 40px 35px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.05);
+  height: 100%;
+  text-align: left !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #f2f4f8;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  margin-bottom: 22px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.feature-icon i {
+  font-size: 45px;
+  color: #0b1b3f !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  display: inline-block;
+  transition: color 0.3s ease, transform 0.3s ease;
+  -webkit-text-stroke: 0px transparent;
+}
+
+.feature-icon i::before {
+  background: none !important;
+  color: inherit !important;
+}
+
+.feature-card:hover .feature-icon i {
+  color: #00aeef !important;
+  transform: translateY(-2px);
+}
+
+/* judul n deskripsi card */
+.feature-card-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  text-align: left !important;
+}
+
+.feature-card-desc {
+  color: #888f99;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 14px;
+  line-height: 26px;
+  margin: 0;
+  text-align: left !important;
+}

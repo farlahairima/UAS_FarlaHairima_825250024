@@ -1,0 +1,72 @@
+.gmaps-section {
+    background-color: #f4f7fa;
+    font-family: 'Work Sans', sans-serif;
+}
+
+.gmaps-heading {
+    color: #0b1b3f;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.gmaps-card {
+    border: none;
+    border-top: 4px solid #00aeef;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(11, 27, 63, 0.08) !important;
+}
+
+.gmaps-location-title,
+.gmaps-form-heading {
+    color: #0b1b3f;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.gmaps-frame {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    display: block;
+}
+
+.gmaps-divider {
+    border-color: #e2e8f0;
+    opacity: 1;
+}
+
+.gmaps-label {
+    color: #0b1b3f;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.gmaps-control {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 11px 14px;
+    background-color: #f8fafc;
+    transition: all 0.25s ease;
+}
+
+.gmaps-control:focus {
+    background-color: #ffffff;
+    border-color: #00aeef;
+    box-shadow: 0 0 0 3px rgba(0, 174, 239, 0.18);
+}
+
+.gmaps-btn {
+    background-color: #0b1b3f;
+    border-color: #0b1b3f;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.gmaps-btn:hover {
+    background-color: #00aeef;
+    border-color: #00aeef;
+}

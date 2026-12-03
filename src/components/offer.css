@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+.offer-section {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  background-image: url('/images/offer-bg1.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+}
+
+/* card */
+.offer-card {
+  background-color: #1a76c1;
+  padding: 50px 40px;
+  border-radius: 8px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* judul welcome */
+.offer-title {
+  font-family: inherit;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* deskripsi */
+.offer-description {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 45px;
+}
+
+/* button view special offers */
+.offer-button {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: #00aeef;
+  color: #ffffff; 
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+  border: 2px solid #00aeef;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.offer-button:hover {
+  background-color: #ffffff;
+  color: #00aeef;           
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* responsive */
+@media (max-width: 991px) {
+  .offer-section {
+    min-height: 450px;
+    padding: 60px 0;
+  }
+
+  .offer-card {
+    padding: 40px 25px;
+  }
+
+  .offer-title {
+    font-size: 34px;
+  }
+
+  .offer-description {
+    font-size: 16px;
+  }
+}

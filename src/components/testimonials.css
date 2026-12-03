@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* header */
+.testi-header,
+.testi-two-header {
+  margin-bottom: 55px;
+}
+
+.testi-two-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.testi-script {
+  color: #00aeef;
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.testi-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.testi-line .dash {
+  display: block;
+  width: 10px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.testi-line .solid {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.testi-two-title {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Home */
+.testimonials-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Poppins', sans-serif;
+}
+
+.testimonials-overlay {
+  padding: 105px 0 95px;
+  width: 100%;
+}
+
+.testi-one-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.testi-one-quote {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.75;
+  margin-bottom: 28px;
+  max-width: 280px;
+}
+
+.testi-one-avatar {
+  width: 80px !important;
+  height: 80px !important;
+  min-width: 80px;
+  min-height: 80px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50% !important;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 16px auto;
+}
+
+.testi-one-name {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Home Two */
+.testimonials-two-section {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+.testimonials-two-overlay {
+  padding: 95px 0 85px;
+  width: 100%;
+}
+
+.testi-two-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 35px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(11, 27, 63, 0.45);
+  border-radius: 3px;
+  text-align: left;
+  height: 100%;
+  transition: border-color 0.3s ease;
+}
+
+.testi-two-card:hover {
+  border-color: rgba(0, 174, 239, 0.7);
+}
+
+.testi-two-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 115px;
+}
+
+.testi-two-avatar {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 3px;
+  margin-bottom: 14px;
+}
+
+.testi-two-stars {
+  display: flex;
+  gap: 4px;
+  color: #00aeef;
+  font-size: 13px;
+}
+
+.testi-two-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.testi-two-quote {
+  color: #e5e7eb;
+  font-size: 13.5px;
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+.testi-two-name {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+}
+
+.testi-two-role {
+  color: #cbd5e1;
+  font-size: 12.5px;
+}
+
+.testi-two-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.testi-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background-color: #ffffff;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.testi-dot.active {
+  background-color: #00aeef;
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+@media (max-width: 576px) {
+  .testi-two-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+  }
+
+  .testi-two-title {
+    font-size: 28px;
+  }
+}

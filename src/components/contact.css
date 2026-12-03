@@ -1,0 +1,135 @@
+.contact-page-section {
+  padding: 90px 0 95px;
+  background-color: #ffffff;
+  font-family: 'Work Sans', 'Poppins', sans-serif;
+}
+
+/* HEADER SECTION */
+.contact-page-header {
+  margin-bottom: 55px;
+}
+
+.contact-page-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
+.contact-page-script {
+  color: #00aeef;
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.contact-page-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.contact-page-line .dash {
+  display: block;
+  width: 10px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.contact-page-line .solid {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.contact-page-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* FORM KIRI */
+.contact-form-wrapper {
+  text-align: left;
+  padding-right: 10px;
+}
+
+.contact-form-heading {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.contact-soft-input {
+  background-color: #ebf6fc !important;
+  border: 1px solid transparent !important;
+  border-radius: 6px;
+  padding: 13px 18px;
+  font-size: 13.5px;
+  color: #0b1b3f;
+  box-shadow: none !important;
+  transition: all 0.25s ease;
+}
+
+.contact-soft-input::placeholder {
+  color: #8a99ad;
+  opacity: 1;
+}
+
+.contact-soft-input:focus {
+  background-color: #ffffff !important;
+  border-color: #28a745 !important;
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.2) !important;
+}
+
+.contact-soft-textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+/* TOMBOL SUBMIT PILL BIRU LEMBUT */
+.contact-pill-submit-btn {
+  width: 100%;
+  background-color: #ebf6fc;
+  color: #00aeef;
+  border: none;
+  border-radius: 50px;
+  padding: 13px 24px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-pill-submit-btn:hover {
+  background-color: #00aeef;
+  color: #ffffff;
+}
+
+/* GOOGLE MAPS KANAN */
+.contact-map-wrapper {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #e5e9f0;
+}
+
+.contact-london-iframe {
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .contact-page-title {
+    font-size: 32px;
+  }
+
+  .contact-form-wrapper {
+    padding-right: 0;
+  }
+}

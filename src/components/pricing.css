@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;800&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+.pricing-section {
+  padding: 95px 0 105px;
+  background-color: #f4f7fa;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* HEADER */
+.pricing-header {
+  margin-bottom: 55px;
+}
+
+.pricing-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
+.pricing-script {
+  color: #00aeef;
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.pricing-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pricing-line .dash {
+  display: block;
+  width: 10px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.pricing-line .solid {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.pricing-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* PRICING CARD */
+.pricing-card {
+  background-color: #ffffff;
+  border-top: 2.5px solid #0b1b3f;
+  border-radius: 3px;
+  padding: 34px 28px 36px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+  text-align: left;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: background-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+/* EFEK HOVER: BACKGROUND KOTAK BERUBAH JADI BIRU TUA */
+.pricing-card:hover {
+  background-color: #0b1b3f;
+  border-top-color: #00aeef;
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(11, 27, 63, 0.25);
+}
+
+.pricing-name {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 18px 0;
+  transition: color 0.35s ease;
+}
+
+/* harga */
+.pricing-price-box {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.pricing-currency {
+  color: #0b1b3f;
+  font-size: 26px;
+  font-weight: 700;
+  margin-right: 4px;
+  transition: color 0.35s ease;
+}
+
+.pricing-amount {
+  color: #00aeef;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pricing-period {
+  color: #1f2937;
+  font-size: 12.5px;
+  font-weight: 500;
+  margin-left: 5px;
+  transition: color 0.35s ease;
+}
+
+.pricing-divider {
+  border: 0;
+  border-top: 1px solid #eef2f6;
+  margin: 0 0 22px 0;
+  transition: border-color 0.35s ease;
+}
+
+/* daftar fitur */
+.pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  flex-grow: 1;
+}
+
+.pricing-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1f2937;
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: color 0.35s ease;
+}
+
+.pricing-arrow {
+  color: #00aeef;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.pricing-feature-item.disabled span {
+  color: #9ca3af;
+  text-decoration: line-through;
+  transition: color 0.35s ease;
+}
+
+.pricing-card:hover .pricing-name,
+.pricing-card:hover .pricing-currency,
+.pricing-card:hover .pricing-period,
+.pricing-card:hover .pricing-feature-item {
+  color: #ffffff;
+}
+
+.pricing-card:hover .pricing-feature-item.disabled span {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.pricing-card:hover .pricing-divider {
+  border-top-color: rgba(255, 255, 255, 0.15);
+}
+
+/* button choose plan */
+.pricing-btn {
+  display: block;
+  width: 100%;
+  padding: 11px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 3px;
+  background-color: transparent;
+  color: #00aeef;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.pricing-btn:hover,
+.pricing-card:hover .pricing-btn {
+  background-color: #00aeef;
+  border-color: #00aeef;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .pricing-title {
+    font-size: 30px;
+  }
+}

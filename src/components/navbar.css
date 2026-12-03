@@ -1,0 +1,111 @@
+/* DROPDOWN MENU & HOVER STYLE (SEMUA DROPDOWN DI NAVBAR) */
+.tripzap-navbar .dropdown-menu {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin-top: 12px;
+  min-width: 220px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(11, 27, 63, 0.12);
+}
+
+.tripzap-navbar .dropdown-item {
+  color: #0b1b3f;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.tripzap-navbar .dropdown-item:last-child {
+  border-bottom: none;
+}
+
+/* Saat kursor diarahkan (hover), focus, atau sedang aktif */
+.tripzap-navbar .dropdown-item:hover,
+.tripzap-navbar .dropdown-item:focus,
+.tripzap-navbar .dropdown-item.active,
+.tripzap-navbar .dropdown-item:active {
+  background-color: #00aeef !important;
+  color: #ffffff !important;
+}
+
+/* logo */
+.tripzap-logo {
+    display: flex;
+    align-items: center;
+    margin-right: 40px;
+}
+
+.logo-image {
+    width: 160px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* menu navbar */
+.tripzap-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* tulisan menu */
+.tripzap-menu .nav-link,
+.tripzap-menu .dropdown-toggle {
+    color: #263746 !important;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0;
+    transition: color 0.3s ease;
+}
+
+.tripzap-menu .nav-link:hover,
+.tripzap-menu .dropdown-toggle:hover {
+    color: #00aeef !important;
+}
+
+/* dropdown */
+.tripzap-menu .dropdown-menu {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 0;
+    margin-top: 15px;
+    min-width: 190px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.10);
+}
+
+/* isi dropdown */
+.tripzap-menu .dropdown-item {
+    color: #263746;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+/* hover dropdown */
+.tripzap-menu .dropdown-item:hover {
+    color: #00aeef;
+    background-color: #f8fafa;
+}
+
+@media (max-width: 991px) {
+    .tripzap-menu {
+        gap: 0;
+        align-items: flex-start;
+        padding-top: 15px;
+    }
+
+    .tripzap-menu .nav-link,
+    .tripzap-menu .dropdown-toggle {
+        padding: 10px 0 !important;
+    }
+
+    .tripzap-menu .dropdown-menu {
+        margin-top: 0;
+        box-shadow: none;
+    }
+}

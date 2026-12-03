@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap');
+
+.cta-section {
+  padding: 110px 0 120px 0;
+  background-color: #ffffff;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* title */
+.cta-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 25px;
+}
+
+/* deskripsi */
+.cta-desc {
+  color: #888f99;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 0 auto 35px auto;
+  font-weight: 400;
+}
+
+/* button contact manager */
+.cta-btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 14px 34px;
+  border: 1px solid #00aeef;
+  border-radius: 4px;
+  color: #00aeef;
+  background-color: transparent;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* efek hover */
+.cta-btn:hover {
+  background-color: #00aeef;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 174, 239, 0.25);
+  transform: translateY(-2px);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 70px 0 80px 0;
+  }
+
+  .cta-title {
+    font-size: 32px;
+  }
+
+  .cta-desc {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+}

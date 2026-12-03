@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap');
+
+.why-choose-section {
+  padding: 95px 0;
+  background-color: #fbfbfb;
+  font-family: 'Work Sans', sans-serif;
+}
+
+/* header */
+.why-choose-header {
+  margin-bottom: 50px;
+}
+
+.why-choose-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
+.why-script {
+  color: #00aeef;
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.why-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.why-line .dash {
+  display: block;
+  width: 10px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.why-line .solid {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #00aeef;
+}
+
+.why-choose-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* cardbox */
+.why-choose-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 32px 26px;
+  border-radius: 4px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  text-align: left;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* efek hover */
+.why-choose-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0b0d10 0%, #4b525c 100%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  z-index: 1;
+}
+
+.why-choose-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+}
+
+.why-choose-card:hover::before {
+  opacity: 1;
+}
+
+/* ikon  */
+.why-icon-outer {
+  position: relative;
+  z-index: 2;
+  width: 66px;
+  height: 66px;
+  min-width: 66px;
+  border-radius: 50%;
+  background-color: #e6f7fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.35s ease;
+}
+
+.why-icon-inner {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #29b6f6;
+  border: 1.5px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px;
+  transition: transform 0.35s ease;
+}
+
+.why-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.why-choose-card:hover .why-icon-outer {
+  background-color: rgba(41, 182, 246, 0.25);
+}
+
+.why-choose-card:hover .why-icon-inner {
+  transform: scale(1.06);
+}
+
+/* teks yg di dalem card */
+.why-card-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.why-card-title {
+  color: #0b1b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  transition: color 0.35s ease;
+}
+
+.why-card-desc {
+  color: #8a8fa3;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  transition: color 0.35s ease;
+}
+
+/* efek hover */
+.why-choose-card:hover .why-card-title {
+  color: #ffffff;
+}
+
+.why-choose-card:hover .why-card-desc {
+  color: #d1d5db;
+}

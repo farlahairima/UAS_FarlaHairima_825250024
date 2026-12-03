@@ -1,0 +1,24 @@
+.scroll-up-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #00aeef;
+  color: #ffffff;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 174, 239, 0.35);
+  z-index: 1050;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-up-btn:hover {
+  background-color: #0b1b3f;
+  transform: translateY(-4px);
+}
